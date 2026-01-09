@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../Verilog_FIR_CDC_Project.srcs/sources_1/new/cdc_sync.v" \
+"../../../../Verilog_FIR_CDC_Project.srcs/sources_1/new/fir_filter.v" \
+"../../../../Verilog_FIR_CDC_Project.srcs/sources_1/new/top_module.v" \
+"../../../../Verilog_FIR_CDC_Project.srcs/sim_1/new/tb_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

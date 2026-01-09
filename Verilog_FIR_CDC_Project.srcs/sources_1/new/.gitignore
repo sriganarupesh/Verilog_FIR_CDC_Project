@@ -1,0 +1,14 @@
+# Ignore simulation, synthesis and Vivado-generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.sdk/
+*.xdc.user
+.vivado/

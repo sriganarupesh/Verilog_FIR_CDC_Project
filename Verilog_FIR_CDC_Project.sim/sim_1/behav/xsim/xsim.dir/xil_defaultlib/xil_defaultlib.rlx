@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sim_1/new/tb_top.v,1767971628,verilog,,,,tb_top,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sources_1/new/cdc_sync.v,1767971134,verilog,,C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sources_1/new/fir_filter.v,,cdc_sync,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sources_1/new/fir_filter.v,1767971115,verilog,,C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sources_1/new/top_module.v,,fir_filter,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sources_1/new/top_module.v,1767971146,verilog,,C:/Users/sriga/Verilog_FIR_CDC_Project/Verilog_FIR_CDC_Project.srcs/sim_1/new/tb_top.v,,top_module,,,../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
